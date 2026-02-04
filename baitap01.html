@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <title>Bài tập 1 - Sản phẩm</title>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="baitap1.html">Bài 1</a>
+        <a href="baitap2.html">Bài 2</a>
+        <a href="baitap3.html">Bài 3</a>
+        <a href="baitap14.html">Bài 14</a>
+    </nav>
+
+    <h2>Danh sách sản phẩm</h2>
+    <div class="search-container">
+        <input type="text" id="search-input" placeholder="Tìm tên sản phẩm..." oninput="handleSearch()">
+    </div>
+    <div id="error-msg" class="error-msg"></div>
+    <div id="product-list" class="product-grid"></div>
+
+    <script src="js/script.js"></script>
+    <script>renderProducts(products);</script>
+</body>
+</html>
